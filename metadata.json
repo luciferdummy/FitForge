@@ -1,0 +1,6 @@
+{
+  "name": "JobMatch & Resume Tailor Engine",
+  "description": "Smart AI job link capture, qualification analyzer, and automatic resume tailoring tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
